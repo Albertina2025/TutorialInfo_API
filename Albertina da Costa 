@@ -1,0 +1,137 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Dados Pessoais e Acadêmicos</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Dados Pessoais</h2>
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>Nome do Pai</th>
+        <th>Nome da Mãe</th>
+        <th>Altura</th>
+        <th>Idade</th>
+        <th>Data de Nascimento</th>
+    </tr>
+    <tr>
+        <td>Olivera Francisco</td>
+        <td>Jaona da Costa</td>
+        <td>Albertina da Costa Francisco</td>
+        <td>1.50m</td>
+        <td>22</td>
+        <td>16/09/2003</td>
+    </tr>
+</table>
+
+<h2>Dados Acadêmicos</h2>
+<table>
+    <tr>
+        <th>Curso</th>
+        <th>Sala</th>
+        <th>Turno</th>
+        <th>Número</th>
+        <th>Turma</th>
+        <th>Escola</th>
+    </tr>
+    <tr>
+        <td>informátida de gestão</td>
+        <td>18</td>
+        <td>1<
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Dados Pessoais e Acadêmicos</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Dados Pessoais</h2>
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>Nome do Pai</th>
+        <th>Nome da Mãe</th>
+        <th>Altura</th>
+        <th>Idade</th>
+        <th>Data de Nascimento</th>
+    </tr>
+    <tr>
+        <td>Olivera Francisco</td>
+        <td>Jaona da Costa</td>
+        <td>Albertina da Costa Francisco</td>
+        <td>1.50m</td>
+        <td>22</td>
+        <td>16/09/2003</td>
+    </tr>
+</table>
+
+<h2>Dados Acadêmicos</h2>
+<table>
+    <tr>
+        <th>Curso</th>
+        <th>Sala</th>
+        <th>Turno</th>
+        <th>Número</th>
+        <th>Turma</th>
+        <th>Escola</th>
+    </tr>
+    <tr>
+        <td>informátida de gestão</td>
+        <td>18</td>
+        <td>1<td>
+        <td>BNI<td>
+        <td>Instituto Médio Comercial de Luanda</td>
+        <td></td
+        
+        
+        
+      
+        
+        >>
+        <td>BNI<td>
+        <td>Instituto Médio Comercial de Luanda</td>
+        <td></td
+        
+        
+        
+      
+        
+        
