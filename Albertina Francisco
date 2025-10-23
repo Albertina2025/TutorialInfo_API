@@ -1,0 +1,56 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Dados Pessoais</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Dados Pessoais</h2>
+
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>Nome do Pai</th>
+        <th>Nome da Mãe</th>
+        <th>Altura</th>
+        <th>Morada</th>
+        <th>Data de Nascimento</th>
+        <th>Telefone</th>
+        <th>Idade</th>
+    </tr>
+    <tr>
+        <td>Albertina Francisco</td>
+        <td>Oliveira Francisco</td>
+        <td>Joana da Costa</td>
+        <td>1.50 m</td>
+        <td>Rua do payol</td>
+        <td>16/09/2003</td>
+        <td>(244)923008138</td>
+        <td>22</td>
+    </tr>
+    <tr>
+        <td>Albertina Francisco</td>
+        <td>Oliveira Francisco</td>
+        <td>Joana Da Costa</td>
+        <td>1.50m</td>
+        <td>Rua do payol</td>
+        <td>16/09/2003
