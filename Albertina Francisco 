@@ -1,0 +1,48 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Os Filhos da Praça</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .produto {
+            margin-bottom: 20px;
+        }
+        img {
+            max-width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Produtos da Loja Os Filhos da Praça</h1>
+
+    <div class="produto">
+        <h2>Produto 1</h2>
+        <img src="link-da-imagem-do-produto-1.jpg" alt="Produto 1">
+        <p>Descrição do Produto 1.</p>
+        <audio controls>
+            <source src="link-do-audio-do-produto-1.mp3" type="audio/mpeg">
+            
+        </audio>
+        <br>
+        <video width="320" height="240" controls>
+            <source src="link-do-video-do-produto-1.mp4" type="video/mp4">
+            
+        </video>
+    </div>
+
+    <div class="produto">
+        <h2>Produto 2</h2>
+        <img src="link-da-imagem-do-produto-2.jpg" alt="Produto 2">
+        <p>Descrição do Produto 2.</p>
+        <audio controls>
+            <source src="link-do-audio-do-produto-2.mp3" type="audio/mpege<marquee behavior="scroll" direction="left">
+Demo scrolling text... right to left!
+</marquee>
